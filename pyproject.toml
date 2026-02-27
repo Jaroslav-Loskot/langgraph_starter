@@ -1,0 +1,27 @@
+[project]
+name = "langgraph-starter"
+version = "0.1.0"
+description = "A minimal, extensible starter template for building agentic AI systems in Python with LangGraph."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.0.2",
+    "langchain-anthropic>=1.0.0",
+    "langchain-openai>=1.0.1",
+    "langgraph>=0.4.0",
+    "pydantic>=2.12.3",
+    "python-dotenv>=1.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0.0",
+    "ruff>=0.5.0",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
